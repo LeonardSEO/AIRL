@@ -1,0 +1,22 @@
+{
+  "format": "airl-policy/1",
+  "draft": 1,
+  "identifier": "AIRL-Attribution-1.0",
+  "licenseRef": "LicenseRef-AIRL-Attribution-1.0",
+  "licenseFile": "LICENSE",
+  "inference": true,
+  "retrievalAndFixedEmbeddings": true,
+  "proprietarySoftware": true,
+  "training": "public-credit",
+  "publicCredit": true,
+  "publicModel": false,
+  "publication": {
+    "beforeDeploymentOrExternalSupply": true,
+    "maxDaysFromFirstUpdate": 90,
+    "minimumYears": 3,
+    "whileOfferedOrDeployed": true,
+    "abandonmentException": true
+  },
+  "tdmReservation": "training-outside-section-3",
+  "separatePermissionPossible": true
+}

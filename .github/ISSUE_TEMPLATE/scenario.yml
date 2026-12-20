@@ -1,0 +1,25 @@
+name: Training scenario
+description: Test the wording against a concrete example
+title: "[Scenario] "
+body:
+  - type: textarea
+    id: facts
+    attributes:
+      label: What happened?
+      description: Use fictional or public facts. Who copied what, which parameters changed, and what was shared?
+    validations:
+      required: true
+  - type: input
+    id: clause
+    attributes:
+      label: Variant and section
+      placeholder: AIRL-Open-1.0 draft 1, section 3.2
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome and possible ambiguity
+      description: Explain the two readings or the smallest clarification you would suggest.
+    validations:
+      required: true

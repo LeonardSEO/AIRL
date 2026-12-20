@@ -1,0 +1,23 @@
+name: CLI bug
+description: Report a reproducible problem with the local tool
+title: "[CLI] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Python version and AIRL commit
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal command and example input
+      description: Use a disposable project. Remove secrets and private data.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed results
+    validations:
+      required: true

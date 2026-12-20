@@ -1,0 +1,115 @@
+AI Reciprocity License — NoTrain 1.0
+AIRL-NoTrain-1.0 | Public draft 1
+SPDX-License-Identifier: LicenseRef-AIRL-NoTrain-1.0
+
+Copyright (c) [YEAR] [RIGHTS HOLDER]
+
+1. Scope and permission
+
+The Work is the material identified by the rights holder (Licensor) as
+covered by this license. Each Licensor grants only rights they control.
+Separately licensed components keep their own terms. You means the person or
+entity exercising these rights.
+
+Subject to the conditions below, each Licensor grants You a worldwide,
+non-exclusive, royalty-free permission for the duration of applicable
+copyright and database rights to use, reproduce, modify, combine, publish,
+display, perform, distribute, sublicense and sell the Work, including in
+proprietary products and hosted services. This grant includes extraction and
+reuse of covered database contents. Section 3 controls Training.
+
+Include the copyright notices and this entire license with copies or
+substantial portions of the Work, including in documentation or a notices
+file accompanying binaries. You may license Your own additions separately.
+Keep these conditions attached to covered material when redistributing or
+sublicensing it. Recipients receive the same offer directly from each
+Licensor. You need not publish application source code merely because You
+use the Work.
+
+2. Using a model and training a model
+
+Training means using the Work as a learning signal to fit or update learned
+parameters of a machine learning model. It includes pretraining,
+fine-tuning, adapter training, reinforcement learning and distillation. It
+includes copying or extracting the Work to prepare such training data,
+including synthetic examples deliberately derived from the Work for that
+purpose. This definition applies only to acts for which the Licensor's
+permission is required.
+
+Ordinary inference, coding assistants, agents, indexing, computing and
+storing embeddings with a fixed model, retrieval-augmented generation and
+evaluation without parameter updates are permitted. These activities do not
+become Training simply because a model processes the Work. Using their
+inputs, outputs, logs or feedback to train a model is a separate act
+assessed under this license.
+
+You may engage a service provider to process the Work on Your behalf under
+these conditions. You remain responsible for the Training You direct.
+Providers receive no independent right to train from Your permission to
+process. A provider may rely on its own valid license or other lawful basis.
+
+Outputs and model parameters are not automatically subject to this license.
+Section 3 sets conditions on permission to conduct Training. The notice
+obligation in Section 1 still applies to any substantial portions of the
+Work copied into an output or model.
+
+3. Training excluded
+
+This license grants no permission for Training, whether personal, academic,
+internal, nonprofit or commercial. Obtain separate permission before
+Training. Publishing a model or providing attribution does not replace that
+permission.
+
+4. Other rights and separate agreements
+
+Where law permits rights to be reserved, the Licensor expressly reserves
+text and data mining rights for Training outside Section 3, including under
+Article 4(3) of Directive (EU) 2019/790. This reservation does not limit
+licensed activities or acts lawful without this grant, including applicable
+research exceptions, fair use and fair dealing. No rights are asserted over
+unprotected facts or ideas.
+
+A separate written agreement with the relevant rights holders may authorize
+other uses, including paid rights for closed-model Training. No obligation
+to offer such an agreement arises. This license does not override
+independent rights, prior grants or mandatory law. No express patent,
+trademark, privacy or publicity rights are granted. You must obtain other
+permissions required for Your use. Do not publish private or confidential
+information to satisfy this license. If that prevents compliance, obtain
+other permission before Training.
+
+5. Compliance and termination
+
+Each grant is irrevocable while You comply. A violation automatically
+terminates the rights granted to You by the affected Licensor. Stop the
+noncompliant use. For a first unintentional violation, rights are
+automatically reinstated prospectively if You fully cure the violation
+within 30 calendar days of discovery or receipt of notice, whichever comes
+first. Other reinstatement requires written consent. Cure includes supplying
+overdue materials and keeping them available for the full required period.
+Reinstatement does not erase accrued claims.
+
+Termination does not end the rights of compliant recipients. Obligations
+already incurred, including applicable publication and notice duties, and
+Section 6 survive termination. If a provision cannot be enforced, the rest
+applies to the extent allowed by law. No additional permission is granted by
+severance. Only the version identified here applies unless the Licensor
+expressly provides another choice.
+
+6. Warranty and liability
+
+TO THE FULLEST EXTENT PERMITTED BY LAW, THE WORK IS PROVIDED AS IS, WITHOUT
+WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. NO LICENSOR OR
+CONTRIBUTOR IS LIABLE FOR LOSS OR DAMAGE ARISING FROM THE WORK OR THIS
+LICENSE, WHETHER IN CONTRACT, TORT OR OTHERWISE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH LOSS OR DAMAGE.
+
+End of terms
+
+Permission to reuse this license text
+
+Anyone may copy, publish and apply this license text verbatim, substituting
+the project copyright notices. Modified terms must use a different name and
+identifier and must not imply endorsement. This permission covers the
+license instrument itself, independently of the Work.

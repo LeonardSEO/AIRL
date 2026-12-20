@@ -1,0 +1,16 @@
+name: Feature or wording proposal
+description: Suggest a change to the terms, tooling or documentation
+title: "[Proposal] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Who is affected, and what are they trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Smallest useful change and a way to test it
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+{
+  "example": true,
+  "model": "Example Code Model",
+  "version": "2.0",
+  "release": "https://example.org/models/code-2",
+  "trainingPurpose": "Fine-tuning code completion",
+  "sources": [
+    {
+      "project": "Example Parser",
+      "source": "https://example.org/parser",
+      "revision": "v1.2.0",
+      "copyright": "Copyright (c) 2026 Example Authors",
+      "license": "LicenseRef-AIRL-Open-1.0"
+    }
+  ]
+}
