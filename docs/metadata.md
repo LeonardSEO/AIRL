@@ -4,7 +4,7 @@ The license text controls. Copy exactly one pair. Change the notice in the text,
 
 | Template | Policy | Custom reference |
 | --- | --- | --- |
-| [Open](../licenses/AIRL-Open-1.0.txt) | [JSON](../policies/AIRL-Open-1.0.json) | `LicenseRef-AIRL-Open-1.0` |
+| [Open](../licenses/AIRL-Open-1.0-draft.2.txt) | [JSON](../policies/AIRL-Open-1.0-draft.2.json) | `LicenseRef-AIRL-Open-1.0-draft.2` |
 | [NoTrain](../licenses/AIRL-NoTrain-1.0.txt) | [JSON](../policies/AIRL-NoTrain-1.0.json) | `LicenseRef-AIRL-NoTrain-1.0` |
 | [Commercial](../licenses/AIRL-Commercial-1.0.txt) | [JSON](../policies/AIRL-Commercial-1.0.json) | `LicenseRef-AIRL-Commercial-1.0` |
 | [Attribution](../licenses/AIRL-Attribution-1.0.txt) | [JSON](../policies/AIRL-Attribution-1.0.json) | `LicenseRef-AIRL-Attribution-1.0` |
@@ -37,7 +37,7 @@ For [Cargo](https://doc.rust-lang.org/cargo/reference/manifest.html#the-license-
 The links assume a root README and license. For a stable local badge, copy the corresponding SVG into your project and change the image path.
 
 ```md
-[![AIRL Open 1.0](https://raw.githubusercontent.com/LeonardSEO/AIRL/main/badges/AIRL-Open-1.0.svg)](LICENSE)
+[![AIRL Open Draft 2](https://raw.githubusercontent.com/LeonardSEO/AIRL/main/badges/AIRL-Open-1.0-draft.2.svg)](LICENSE)
 [![AIRL NoTrain 1.0](https://raw.githubusercontent.com/LeonardSEO/AIRL/main/badges/AIRL-NoTrain-1.0.svg)](LICENSE)
 [![AIRL Commercial 1.0](https://raw.githubusercontent.com/LeonardSEO/AIRL/main/badges/AIRL-Commercial-1.0.svg)](LICENSE)
 [![AIRL Attribution 1.0](https://raw.githubusercontent.com/LeonardSEO/AIRL/main/badges/AIRL-Attribution-1.0.svg)](LICENSE)

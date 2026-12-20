@@ -1,0 +1,25 @@
+{
+  "format": "airl-policy/1",
+  "draft": 2,
+  "identifier": "AIRL-Open-1.0-draft.2",
+  "licenseRef": "LicenseRef-AIRL-Open-1.0-draft.2",
+  "licenseFile": "LICENSE",
+  "inference": true,
+  "retrievalAndFixedEmbeddings": true,
+  "proprietarySoftware": true,
+  "training": "public-model-and-credit",
+  "publicCredit": true,
+  "publicModel": true,
+  "publication": {
+    "beforeDeploymentOrExternalSupply": true,
+    "maxDaysFromFirstUpdate": 90,
+    "checkpointIntervalDays": 90,
+    "finalWithinDays": 30,
+    "finalByNextCheckpointDeadline": true,
+    "minimumYears": 3,
+    "whileOfferedOrDeployed": true,
+    "abandonmentException": true
+  },
+  "tdmReservation": "training-outside-section-3",
+  "separatePermissionPossible": true
+}

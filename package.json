@@ -1,0 +1,9 @@
+{
+  "name": "airl-reciprocity",
+  "version": "1.0.0-draft.2",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "bin": {"airl": "bin/airl.cjs"},
+  "files": ["airl.py", "licenses", "bin", "LICENSE"],
+  "engines": {"node": ">=18"}
+}

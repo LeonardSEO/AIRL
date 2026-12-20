@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "airl-reciprocity"
+version = "1.0.0.dev2"
+description = "AI Reciprocity License CLI"
+requires-python = ">=3.10"
+license = "LicenseRef-AIRL-Open-1.0-draft.2"
+license-files = ["LICENSE"]
+[project.scripts]
+airl = "airl:main"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["airl.py", "licenses"]

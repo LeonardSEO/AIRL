@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline AIRL draft 1 explorer and guarded license installer. Python 3.10+."""
+"""Offline AIRL explorer and guarded license installer. Python 3.10+."""
 import argparse
 import hashlib
 import json
@@ -27,7 +27,7 @@ FIELDS = ("LICENSE", "airl.json")
 
 
 def identifier(variant):
-    return f"AIRL-{VARIANTS[variant][0]}-1.0"
+    return f"AIRL-{VARIANTS[variant][0]}-1.0" + ("-draft.2" if variant == "open" else "")
 
 
 def policy(variant):
@@ -35,7 +35,7 @@ def policy(variant):
     publish = variant in ("open", "attribution")
     return {
         "format": "airl-policy/1",
-        "draft": 1,
+        "draft": 2 if variant == "open" else 1,
         "identifier": name,
         "licenseRef": "LicenseRef-" + name,
         "licenseFile": "LICENSE",
@@ -48,6 +48,8 @@ def policy(variant):
         "publication": {
             "beforeDeploymentOrExternalSupply": True,
             "maxDaysFromFirstUpdate": 90,
+            **({"checkpointIntervalDays": 90, "finalWithinDays": 30,
+                "finalByNextCheckpointDeadline": True} if variant == "open" else {}),
             "minimumYears": 3,
             "whileOfferedOrDeployed": True,
             "abandonmentException": True,
@@ -92,7 +94,7 @@ def identify(text):
     return kind, notices[0]
 
 
-def check(root):
+def check(root, required=None):
     files = read_files(root, reviewing=True)
     if len(files) != 2:
         raise ValueError("Expected LICENSE and airl.json.")
@@ -100,12 +102,14 @@ def check(root):
     notices = NOTICE.findall(text)
     if len(notices) == 1:
         for variant in VARIANTS:
+            if required and variant != required:
+                continue
             expected = render(variant, notices[0])
             if (text == expected["LICENSE"]
                     and files["airl.json"].decode().replace("\r\n", "\n") == expected["airl.json"]):
                 print(f"OK  {identifier(variant)}  LICENSE + airl.json")
                 return
-    raise ValueError("License or policy differs from the canonical draft 1 pair.")
+    raise ValueError("License or policy differs from the expected canonical pair.")
 
 
 def tracked(root):
@@ -157,7 +161,7 @@ def apply(args):
             raise ValueError("New project: specify --year YYYY and --holder NAME.")
         label, notice = "unlicensed", f"Copyright (c) {args.year} {args.holder}"
     result = render(args.variant, notice)
-    print(f"{label} -> {identifier(args.variant)}   (public draft 1)")
+    print(f"{label} -> {identifier(args.variant)}   (public draft {policy(args.variant)['draft']})")
     print(notice)
     print("Review rights, nested licenses, README badges and package metadata.")
     if args.write:
@@ -170,7 +174,7 @@ def apply(args):
 
 
 def demo(variant):
-    print(f"{identifier(variant)}  /  public draft 1")
+    print(f"{identifier(variant)}  /  public draft {policy(variant)['draft']}")
     print("Ship a closed-source app      Allowed")
     print("Use a coding agent or RAG     Allowed")
     for title, key in [("Train an open model", "open"), ("Train a closed model", "closed")]:
@@ -191,8 +195,7 @@ def main():
         sub = commands.add_parser(name)
         if name != "demo":
             sub.add_argument("directory", type=Path)
-        if name != "check":
-            sub.add_argument("--variant", choices=VARIANTS, default="open")
+        sub.add_argument("--variant", choices=VARIANTS, default=None if name == "check" else "open")
         if name == "apply":
             sub.add_argument("--holder")
             sub.add_argument("--year", type=int)
@@ -204,7 +207,7 @@ def main():
         if args.command == "demo":
             demo(args.variant)
         elif args.command == "check":
-            check(args.directory.resolve())
+            check(args.directory.resolve(), args.variant)
         else:
             apply(args)
     except (OSError, ValueError, subprocess.CalledProcessError) as error:

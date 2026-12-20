@@ -17,3 +17,16 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python airl.py check .
       - run: python -m unittest discover -s tests -v
+      - uses: ./
+      - name: Reject modified license terms
+        run: |
+          mkdir invalid
+          cp LICENSE airl.json invalid/
+          echo 'Extra terms' >> invalid/LICENSE
+      - uses: ./
+        id: negative
+        continue-on-error: true
+        with:
+          directory: invalid
+      - if: steps.negative.outcome != 'failure'
+        run: exit 1

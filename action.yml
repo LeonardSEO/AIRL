@@ -1,0 +1,21 @@
+name: AIRL license check
+description: Verify the current AIRL template, selected variant and canonical airl.json
+inputs:
+  variant:
+    description: 'Required variant (open, attribution, commercial or notrain)'
+    required: false
+    default: open
+  directory:
+    description: Project path relative to the checkout
+    required: false
+    default: .
+runs:
+  using: composite
+  steps:
+    - name: Compare license and policy
+      shell: bash
+      env:
+        AIRL_VARIANT: ${{ inputs.variant }}
+        AIRL_DIRECTORY: ${{ inputs.directory }}
+      run: |
+        python3 -I "$GITHUB_ACTION_PATH/airl.py" check "$GITHUB_WORKSPACE/$AIRL_DIRECTORY" --variant "$AIRL_VARIANT"

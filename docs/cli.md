@@ -22,7 +22,7 @@ python3 airl.py apply "$project" --year 2026 --holder "Example Authors" --write 
 python3 airl.py check "$project"
 ```
 
-The last line should print `OK  AIRL-Open-1.0  LICENSE + airl.json`. The check compares a single copyright notice, the template and canonical JSON, allowing CRLF line endings. It does not check copyright ownership, project metadata, dependencies or actual compliance.
+The last line should print `OK  AIRL-Open-1.0-draft.2  LICENSE + airl.json`. The check compares a single copyright notice, the template and canonical JSON, allowing CRLF line endings. It does not check copyright ownership, project metadata, dependencies or actual compliance.
 
 ## Replacing MIT or MITNC
 

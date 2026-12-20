@@ -30,7 +30,7 @@ class Draft(unittest.TestCase):
                         *args, ok=ok)
 
     def test_repository(self):
-        self.assertIn("OK  AIRL-Open-1.0", self.cli("check", str(ROOT)))
+        self.assertIn("OK  AIRL-Open-1.0-draft.2", self.cli("check", str(ROOT)))
 
     def test_four_templates_policies_and_badges(self):
         sections = set()
@@ -63,6 +63,19 @@ class Draft(unittest.TestCase):
             self.assertIn(airl.identifier(v), self.cli("check", "."))
             for name in airl.FIELDS:
                 (self.d / name).unlink()
+
+    def test_required_variant(self):
+        self.install("--variant", "commercial", "--write", "--confirm-rights")
+        self.cli("check", ".", "--variant", "open", ok=False)
+        self.cli("check", ".", "--variant", "commercial")
+
+    def test_open_schedule(self):
+        schedule = airl.policy("open")["publication"]
+        self.assertEqual(schedule["checkpointIntervalDays"], 90)
+        self.assertEqual(schedule["finalWithinDays"], 30)
+        self.assertTrue(schedule["finalByNextCheckpointDeadline"])
+        self.assertEqual(schedule["minimumYears"], 3)
+        self.assertNotIn("checkpointIntervalDays", airl.policy("attribution")["publication"])
 
     def test_preview_and_missing_confirmation(self):
         self.assertIn("Preview only", self.install())

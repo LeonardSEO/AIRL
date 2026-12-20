@@ -1,6 +1,6 @@
 AI Reciprocity License — Open 1.0
-AIRL-Open-1.0 | Public draft 1
-SPDX-License-Identifier: LicenseRef-AIRL-Open-1.0
+AIRL-Open-1.0-draft.2 | Public draft 2
+SPDX-License-Identifier: LicenseRef-AIRL-Open-1.0-draft.2
 
 Copyright (c) 2026 Leonard van Hemert
 
@@ -88,25 +88,39 @@ sufficient if it identifies the relevant entries and model. Group releases
 may share a record if the mapping is clear. No per-output credit is
 required.
 
-3.4. The publication deadline is the earlier of (i) first provision of the
-trained model to another party or use in production, including internal
-deployment or a hosted API, and (ii) 90 calendar days after the first
-parameter update using the Work in that training run. Confidential work by a
-contractor solely to carry out that run or its evaluation counts as internal
-development. Restarting, renaming or continuing substantially the same run
-does not reset the clock. Publish subsequent versions incorporating further
-Training by the same rule, using the first such update after the previous
-publication as the new start. Internal checkpoints need not be released
-separately if represented by the released result and never deployed or
-supplied separately.
+3.4. Publication schedule
 
-Keep required materials publicly accessible for at least three years after
-publication and for as long as You provide or deploy that version, whichever
-is longer. A stable third-party archive is acceptable. An experiment
-permanently abandoned before the deadline, never deployed or supplied
-outside internal development, is exempt from publication if You delete its
-trained parameters and recoverable checkpoints by that deadline and carry no
-learned result into another model.
+(a) Day 0 is the first parameter update using the Work in a run. At day 90
+and every 90 calendar days thereafter while Training continues, publish the
+most recent usable checkpoint in that run, including all materials required
+by Sections 3.1 through 3.3. A usable checkpoint is a saved state from which
+the actual model can be reconstructed and run, even if its quality is
+provisional. Save such a state at each deadline if no current checkpoint
+exists. Do not substitute a smaller model or withhold a more recent usable
+state. Identify the run, update step and checkpoint date. A previously
+published state need not be duplicated if unchanged.
+
+(b) Publish the final trained version within 30 calendar days after the run
+ends and no later than the next 90-day deadline, whichever comes first. The
+run ends when You complete Training or decide to retain the result without
+further Training. A pause does not suspend the schedule. Resuming, renaming
+or splitting substantially the same run does not restart the clock.
+
+(c) In all cases publish each version before first supplying it to another
+party or using it in production, including internal deployment or a hosted
+API. A contractor working confidentially and solely to conduct or evaluate
+the run counts as internal development. Early publication does not reset the
+schedule. Other internal checkpoints need not be published separately.
+
+(d) Keep each required release accessible without charge for at least three
+years after publication and for as long as You supply or deploy that
+version, whichever is longer. A stable third-party archive is acceptable.
+
+(e) An experiment permanently abandoned before its first publication
+deadline, never deployed or supplied outside internal development, is exempt
+if You delete its trained parameters and recoverable checkpoints by that
+deadline and carry no learned result into another model. Later abandonment
+does not cancel duties already incurred.
 
 4. Other rights and separate agreements
 

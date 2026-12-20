@@ -15,6 +15,18 @@ These examples assume you rely on the current draft and no independent permissio
 
 **Ask** means obtain separate permission first. **Release** means meeting all of Open §3, including the code, data information and reuse terms. **Credit** means a public record meeting the variant's timing and retention requirements.
 
+## AIRL-Open Draft 2 and long runs
+
+Day 0 is the first parameter update using the Work. Each release includes the actual runnable state, code, data information and credit. The examples below assume no earlier use or supply.
+
+| Run | Checkpoints | Final deadline |
+| --- | --- | --- |
+| Ends on day 80 | None | Day 90, the next boundary |
+| Ends on day 200 | Days 90 and 180 | Day 230 |
+| Paused on day 100, resumed on day 170 | Days 90 and 180 if still running | The schedule never resets |
+
+If the day 200 result is deployed on day 205, publish before deployment. Keep each release available for at least three years and throughout any longer supply or deployment. Attribution retains its own draft 1 schedule.
+
 ## Four boundary cases
 
 **The tool provider keeps chats.** Reading code to answer your question is ordinary inference. If the provider later trains on the captured code, evaluate that use separately. Check its terms and data controls before sending material. AIRL cannot change the provider's settings.

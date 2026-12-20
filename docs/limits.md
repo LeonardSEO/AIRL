@@ -15,7 +15,7 @@ AIRL is a proposal for a conditional grant of permission. The [English text](../
 
 The [Open Source Definition](https://opensource.org/osd) protects use across fields of endeavor. AIRL restricts training and is presented as source-available. The word “Open” describes what the trainer must return. It does not certify the underlying software or the model. This project has no official SPDX short identifier.
 
-A first update starts the clock because a trainer can keep a model “in development” indefinitely. Ninety days gives room for experiments. Earlier deployment accelerates disclosure. Three years gives others time to reproduce the work. Both periods are design proposals open to criticism. A project with genuinely confidential inputs may need a separate agreement.
+A first update starts the clock because a trainer can keep a model “in development” indefinitely. Ninety days gives room for experiments. Earlier deployment accelerates disclosure. Three years gives others time to reproduce the work. These periods and the 30-day final release window are design proposals open to criticism. A project with genuinely confidential inputs may need a separate agreement.
 
 ## Design references
 
