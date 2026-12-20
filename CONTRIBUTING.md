@@ -22,3 +22,7 @@ Use disposable directories for write tests. No network access or credentials are
 4. Submit a pull request with your test results. Confirm you can contribute the material under the repository license, including the reuse permission for license instruments.
 
 Review is best effort. Report security issues through [the private route](SECURITY.md).
+
+## Website
+
+GitHub Pages serves the static files under `docs/`. Run `python3 build_site.py` after updating the templates or policy generator. Preview locally with `python3 -m http.server 8000 -b 127.0.0.1 -d docs`. Exercise all four downloads and verify each pair with `python3 airl.py check DIRECTORY --variant NAME`.

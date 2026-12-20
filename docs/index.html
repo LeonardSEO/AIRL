@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIRL-Open · Build freely. Train reciprocally.</title>
+<meta name="description" content="Share software with a condition for AI training. Choose an AI Reciprocity License, explore publication deadlines and download your license.">
+<meta property="og:image" content="https://raw.githubusercontent.com/LeonardSEO/AIRL/main/assets/social.png">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="catalog.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<header>
+<nav><a class="brand" href="./"><img src="mark.svg" width="32" height="32" alt="">AIRL</a><a href="#choose">License picker</a><a href="#dates">Timeline</a><a href="https://github.com/LeonardSEO/AIRL">GitHub ↗</a></nav>
+<div class="hero">
+<div><small>AI Reciprocity License &nbsp; / &nbsp; Open · Draft 2</small>
+<h1>Build freely.<br><em>Train reciprocally.</em></h1>
+<p>Build a paid app. Keep your source private. If you train on AIRL-Open code, share a model others can run and change, or get permission first.</p>
+<div class="buttons"><a class="btn" href="#choose">Get AIRL-Open</a><a href="https://github.com/LeonardSEO/AIRL/blob/main/LICENSE">Read the terms ↗</a></div>
+</div>
+<img alt="" src="mark.svg">
+</div>
+</header>
+<main>
+<section id="choose">
+<small>01 &nbsp; / &nbsp; License picker</small>
+<h2>What should trainers give back?</h2>
+<p>All four variants allow commercial apps, coding assistants, retrieval and fixed-model embeddings. Choose the condition for training.</p>
+<noscript><a href="https://github.com/LeonardSEO/AIRL/tree/main/licenses">Get the templates on GitHub</a>. Enable JavaScript for the picker.</noscript>
+<div class="picker">
+<fieldset><legend>Training condition</legend>
+<label><input name="rule" type="radio" value="open" checked>Share the model and credit</label>
+<label><input name="rule" type="radio" value="attribution">Give public credit only</label>
+<label><input name="rule" type="radio" value="commercial">Ask before commercial training</label>
+<label><input name="rule" type="radio" value="notrain">Ask before any training</label>
+</fieldset>
+<article>
+<div aria-live="polite"><small id="draft"></small><h3 id="name">AIRL-Open</h3><p id="summary"></p></div>
+<a id="terms" href="https://github.com/LeonardSEO/AIRL/blob/main/LICENSE">Read full text ↗</a>
+<form>
+<label for="holder">Rights holder</label><label for="year">Year</label>
+<input id="holder" placeholder="Your name or company" maxlength="220" required>
+<input id="year" type="number" min="1000" max="9999" required>
+<div class="buttons"><button class="btn">Download LICENSE</button><a id="json" download="airl.json">Get airl.json</a></div>
+</form>
+<p class="fine">Generated in your browser. Check your rights and keep third-party notices before adopting.</p>
+</article>
+</div>
+</section>
+<section id="dates">
+<small>02 &nbsp; / &nbsp; AIRL-Open §3.4</small>
+<h2>When do I publish?</h2>
+<p>Count from the first parameter update using the work. For a continuous run, release the latest usable checkpoint every 90 days. The final model is due within 30 days of completion or at the next boundary, whichever comes first.</p>
+<label for="duration">Training duration <strong id="days"></strong></label>
+<input id="duration" type="range" min="1" max="720" value="200">
+<div id="schedule" aria-live="polite"></div>
+<p class="fine">Example with no earlier deployment. Publish each version before any production use or external supply. Keep each release available for at least three years and throughout any longer use or supply. <a href="https://github.com/LeonardSEO/AIRL/blob/main/LICENSE">See exceptions and full terms.</a></p>
+</section>
+<section id="tools">
+<small>03 &nbsp; / &nbsp; Developer tools</small>
+<h2>Try it in your terminal.</h2>
+<p>Run the demo directly from GitHub with uv and Git, or use npx with Git and Python 3.10+.</p>
+<div class="cmd"><code>uvx --from git+https://github.com/LeonardSEO/AIRL airl demo</code><button>Copy</button></div>
+<div class="cmd"><code>npx github:LeonardSEO/AIRL demo</code><button>Copy</button></div>
+<p><a href="https://github.com/LeonardSEO/AIRL#check-pull-requests">Verify a repository with GitHub Actions ↗</a></p>
+</section>
+</main>
+<footer><b>AIRL-Open</b><span>Source-available public draft. No OSI approval or official SPDX listing. English license terms control.</span><a href="https://github.com/LeonardSEO/AIRL/blob/main/docs/limits.md">Legal limits ↗</a></footer>
+</body></html>

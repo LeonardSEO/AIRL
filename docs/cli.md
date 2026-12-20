@@ -40,3 +40,23 @@ Only `LICENSE` and `airl.json` are written. No commits, pushes, package updates 
 ## Before publishing
 
 Review package metadata, lockfile root entries, plugin directories, source headers, distribution archives, website terms and README badges. Leave dependency notices intact. Document the first covered revision and preserve existing releases. See [metadata](metadata.md) and [limits](limits.md).
+
+## Run directly from GitHub
+
+These commands fetch the package from GitHub. No npm or PyPI registry release is required. The first run needs network access. Review the referenced code before installing. The Node launcher calls Python, so it needs Python 3.10+ as well as Node 18+ and Git.
+
+```sh
+npx github:LeonardSEO/AIRL demo
+uvx --from git+https://github.com/LeonardSEO/AIRL airl demo
+```
+
+For reproducible checks, pin the CLI to the reviewed revision. Run these from your target repository.
+
+```sh
+npx github:LeonardSEO/AIRL#e85065216184de3c7375034fa0bc17a7952bd6ae check . --variant open
+uvx --from git+https://github.com/LeonardSEO/AIRL@e85065216184de3c7375034fa0bc17a7952bd6ae airl check . --variant open
+```
+
+Replace `demo` with `apply . --year 2026 --holder "Example Authors"` to preview. The CLI accepts `--variant open`, `commercial`, `attribution` or `notrain`. Without a requested variant, the CLI check accepts any current canonical pair. The GitHub Action defaults to Open.
+
+Open Draft 1 stays available at [its original revision](https://github.com/LeonardSEO/AIRL/tree/fcc521f7ddead0f076c30bc7dddc9a6ff0e6303d). To migrate manually, first confirm rights. Compare section 3.4, preserve the original notices, change both the license and policy together and document the first covered commit. The installer refuses to overwrite an existing policy.

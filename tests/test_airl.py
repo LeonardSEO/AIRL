@@ -49,8 +49,14 @@ class Draft(unittest.TestCase):
                              .attrib["aria-label"], key)
         self.assertEqual(len(sections), 1)
 
+    def test_site_catalog(self):
+        from build_site import bundle
+        self.assertEqual((ROOT / "docs/catalog.js").read_text("utf-8"), bundle())
+
     def test_local_links(self):
         for path in ROOT.rglob("*.md"):
+            if ".venv" in path.parts or "node_modules" in path.parts:
+                continue
             doc = re.sub(r"```.*?```", "", path.read_text("utf-8"), flags=re.S)
             for target in re.findall(r'\]\(([^)]+)\)', doc):
                 if not target.startswith(("https://", "#")):
