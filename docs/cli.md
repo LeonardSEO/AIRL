@@ -53,7 +53,7 @@ uvx --from git+https://github.com/LeonardSEO/AIRL airl demo
 For reproducible checks, pin the CLI to the reviewed revision. Run these from your target repository.
 
 ```sh
-npx github:LeonardSEO/AIRL#e85065216184de3c7375034fa0bc17a7952bd6ae check . --variant open
+npx https://codeload.github.com/LeonardSEO/AIRL/tar.gz/e85065216184de3c7375034fa0bc17a7952bd6ae check . --variant open
 uvx --from git+https://github.com/LeonardSEO/AIRL@e85065216184de3c7375034fa0bc17a7952bd6ae airl check . --variant open
 ```
 

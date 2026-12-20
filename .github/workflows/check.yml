@@ -30,3 +30,8 @@ jobs:
           directory: invalid
       - if: steps.negative.outcome != 'failure'
         run: exit 1
+      - name: Verify the pinned consumer example
+        uses: LeonardSEO/AIRL@e85065216184de3c7375034fa0bc17a7952bd6ae
+        with:
+          variant: open
+          directory: .
