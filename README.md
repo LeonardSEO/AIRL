@@ -16,9 +16,21 @@ Imagine you publish a small PDF parser.
 | Answer questions about invoices with a fixed model | **Yes.** Retrieval and embeddings are allowed. |
 | Train a model to write better parsers | **Share the model** and credit the project, or negotiate separate rights first. |
 
-A solo developer and a large AI lab get the same offer. The test is simple. **Can the people who wrote the code run the model it helped train?**
+**Can the people who wrote the code run the model it helped train?** The same test applies to a solo developer and a large AI lab.
 
 > **For review.** AIRL is a source-available license proposal. It has no OSI approval or official SPDX listing. It cannot revoke earlier grants or override statutory exceptions. [Read the practical limits](docs/limits.md) before adopting it.
+
+## Try it locally
+
+Git and Python 3.10+ are enough. The CLI runs offline after cloning. No account, API key or packages required.
+
+```sh
+git clone --depth 1 https://github.com/LeonardSEO/AIRL.git && cd AIRL && python3 airl.py demo
+```
+
+[![CLI comparison of Open and Attribution using the same four scenarios](assets/demo.gif)](docs/cli.md)
+
+The demo displays policy summaries. It does not inspect a model or determine your legal rights.
 
 ## What comes back?
 
@@ -42,18 +54,6 @@ Pick **one** license. All four allow personal use, commercial software, propriet
 | [![Attribution](badges/AIRL-Attribution-1.0.svg)](licenses/AIRL-Attribution-1.0.txt) | Publish credit. The model may stay private. |
 
 A rights holder can negotiate [separate paid terms](examples/permission-request.md). AIRL sets no fee. [Compare real-world cases](docs/scenarios.md) · [Design references](docs/limits.md#design-references)
-
-## Try it locally
-
-Git and Python 3.10+ are enough. The CLI runs offline after cloning. No account, API key or packages required.
-
-```sh
-git clone --depth 1 https://github.com/LeonardSEO/AIRL.git && cd AIRL && python3 airl.py demo
-```
-
-[![CLI comparison of Open and Attribution using the same four scenarios](assets/demo.gif)](docs/cli.md)
-
-The demo displays policy summaries. It does not inspect a model or determine your legal rights.
 
 ## Put it in a repository
 
